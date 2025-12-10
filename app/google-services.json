@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "222185455500",
+    "firebase_url": "https://aditprak-47fcd-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "aditprak-47fcd",
+    "storage_bucket": "aditprak-47fcd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222185455500:android:21aa467d209103895aa0a9",
+        "android_client_info": {
+          "package_name": "com.adit.post_pmob8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3-SYal0MUgXO0u1jbKiPdp7BpRVUR2Zo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
